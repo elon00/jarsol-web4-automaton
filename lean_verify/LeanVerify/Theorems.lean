@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms jarsol_web4_automaton_paused_fail_closed
+#print axioms jarsol_web4_automaton_bad_sig_fail_closed
+#print axioms jarsol_web4_automaton_replay_rejected
+#print axioms jarsol_web4_automaton_exec_preserves_quota
+end LeanVerify
